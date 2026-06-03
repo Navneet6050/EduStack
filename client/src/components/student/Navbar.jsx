@@ -26,7 +26,7 @@ const Navbar = () => {
       });
 
       if (data.success) {
-        toast.success("Request sent to admin for approval. You'll be notified once approved.");
+        toast.success(data.message || "Request sent to admin for approval. You'll be notified once approved.");
       } else {
         toast.error(data.message);
       }
