@@ -36,7 +36,6 @@ You can also use provider-specific SMTP settings with `MAIL_HOST`, `MAIL_PORT`, 
 - `/api/admin/*`
 - `/api/ai/*`
 - `/clerk`
-- `/stripe`
 
 The scaffold mirrors the old JSON response shape: `{ "success": true }` or `{ "success": false, "message": "..." }`.
 
